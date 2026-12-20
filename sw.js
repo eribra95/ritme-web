@@ -1,7 +1,7 @@
 // Keeps the app available without internet. A new version is picked up the
 // next time the app is opened with a connection.
 const CACHE = 'ritme-1a46fa1abf';
-const FILES = ["./","./app/static/js/web/index-ee8978ecfc4f9f8b468c577c2b8afbd4.js","./icons/icon-180.png","./icons/icon-192.png","./icons/icon-512.png","./manifest.webmanifest"];
+const FILES = ["./","./index-ee8978ecfc4f9f8b468c577c2b8afbd4.js","./icon-180.png","./icon-192.png","./icon-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()));
